@@ -1,5 +1,5 @@
-"""Here I document everything I have learned for the freecodecamp python course under 'Python Basics'. All the code with explanations are documented here. The certification projects will get their own 
-  coding file"""
+"""Here I document everything I have learned for the freecodecamp python course under 'Python Basics' which has to do with variables and strings. All the code with explanations are documented here. 
+The certification projects and labs will get their own coding file"""
 
 # Workshop 1: printing a report card. Purpose: learn about data types and checking types
 
