@@ -1,4 +1,4 @@
-"""Here i document everything that has to do with the basics of Numbers, Boolians and Conditionals in Python."""
+"""Here i document everything that has to do with the basics of Numbers and working with numbers in Python."""
 
 # Addition, subtraction, multiplication and division works the same way for Integers and floats. if ints and floats are mixed, then result = float
 # list of operators: addition: +, subtraction: -, multiplication: *, division: /, floor division: //, raising power: **, modulo division: %
