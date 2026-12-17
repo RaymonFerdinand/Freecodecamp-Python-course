@@ -1,5 +1,4 @@
 
-```python
 def caesar(text, shift, encrypt=True):
 
     if not isinstance(shift, int) or isinstance(shift, bool):
@@ -27,4 +26,3 @@ encrypted_text = 'Pbhentr vf sbhaq va hayvxryl cynprf.'
 
 decrypted_text = decrypt(encrypted_text, 13)
 print(decrypted_text)
-```
