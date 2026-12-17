@@ -1,6 +1,7 @@
+"""Here, i build a caesar encrypter which encrypts and decrypts messages using a simple letter-shift"""
 
 def caesar(text, shift, encrypt=True):
-
+    """we encrypt text by using an integer shift value. 'shift' also may no"""
     if not isinstance(shift, int) or isinstance(shift, bool):
         return 'Shift must be an integer value.'
 
@@ -25,4 +26,4 @@ def decrypt(text, shift):
 encrypted_text = 'Pbhentr vf sbhaq va hayvxryl cynprf.'
 
 decrypted_text = decrypt(encrypted_text, 13)
-print(decrypted_text)
+print(decrypted_text) # Courage is found in unlikely places.
